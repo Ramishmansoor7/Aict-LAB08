@@ -1,0 +1,7 @@
+# Files and folder Git must not track
+. log
+. Tmp
+mod_modules/
+env
+vscode/
+Thumbs.db
